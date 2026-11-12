@@ -9,8 +9,7 @@ The model so far is a **Poisson-Gamma conjugate model**. Pooled across the Big-5
 ## Team and contributions
 
 - Roy ([@Powfu318](https://github.com/Powfu318)): data pipeline, EDA, Poisson-Gamma baseline
-- _(teammate)_:
-- _(teammate)_:
+- Jason:
 
 ## Getting started
 
